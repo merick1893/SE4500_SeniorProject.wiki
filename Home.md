@@ -1,4 +1,4 @@
-# **Welcome to the SE4500_SeniorProject wiki!**
+## **Welcome to the SE4500_SeniorProject wiki!**
 This page is open to modification, but will serve as a useful way to collate design decisions, code, and useful information/links.
 
 ## **Project Team Members:**
