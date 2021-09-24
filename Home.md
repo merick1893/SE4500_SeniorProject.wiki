@@ -14,3 +14,4 @@ We propose to create a chatbot for students, faculty and staff that provides the
 * IEEE Standards for SDD: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5167255 (Possibly out of date)
 * Google Chatbot API: https://developers.google.com/chat/concepts/bots
 * IBM Watson: https://www.ibm.com/watson/developer
+* Coursera: https://www.coursera.org/projects/build-deploy-ai-messenger-chatbot-ibm-watson
